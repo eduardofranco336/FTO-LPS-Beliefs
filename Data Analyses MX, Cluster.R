@@ -1,5 +1,4 @@
 # -------------------- starting -------------------------------------- ####
-setwd("C:/Users/Usuario/Dropbox/PUCP/Investigaciones/Dora Herrera")
 #loading required packages
 library(foreign)
 library(dplyr)
@@ -1690,3 +1689,4 @@ pairwise_t_test(data = df6, formula = fscore_Inv ~ education_group,
 # bootstrap???
 # control for age????
 lm(data = df6, formula = fscore_Imp ~ education_group*age,) 
+
